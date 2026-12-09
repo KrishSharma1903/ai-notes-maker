@@ -1,0 +1,43 @@
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFontSizes = ["2rem", "1.5rem", "1.2rem", "1rem", "0.9rem", "0.8rem"]
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+baseRadius = "0.5rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+linkUnderline = false
+
+[theme.light]
+primaryColor = "#4f46e5"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f7f7f8"
+codeBackgroundColor = "#f4f4f5"
+textColor = "#18181b"
+linkColor = "#4f46e5"
+borderColor = "#e4e4e7"
+grayColor = "#71717a"
+blueColor = "#4f46e5"
+greenColor = "#16a34a"
+redColor = "#dc2626"
+yellowColor = "#ca8a04"
+
+[theme.dark]
+primaryColor = "#5e6ad2"
+backgroundColor = "#0a0a0b"
+secondaryBackgroundColor = "#18181b"
+codeBackgroundColor = "#27272a"
+textColor = "#fafafa"
+linkColor = "#a5b4fc"
+borderColor = "#27272a"
+grayColor = "#a1a1aa"
+blueColor = "#818cf8"
+greenColor = "#4ade80"
+redColor = "#f87171"
+yellowColor = "#facc15"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 50

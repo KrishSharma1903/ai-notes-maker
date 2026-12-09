@@ -1,0 +1,10 @@
+streamlit>=1.66
+google-genai>=2.32
+pydantic>=2.14
+pypdf>=6.0
+python-dotenv>=1.2
+numpy>=2.0
+scikit-learn>=1.7
+sentence-transformers>=5.0
+pytest>=8.0
+reportlab>=4.0
