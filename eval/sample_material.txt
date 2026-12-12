@@ -1,0 +1,61 @@
+=== The Cell
+The cell is the smallest unit of life. All living things are made of one or more cells. Prokaryotic cells, such as bacteria, have no nucleus, and their DNA floats freely in the cytoplasm. Eukaryotic cells, found in plants and animals, keep their DNA inside a nucleus.
+Mitochondria are the organelles that release energy from food through respiration. Ribosomes are the organelles that build proteins. The cell membrane controls what enters and leaves the cell. Plant cells also have a rigid cell wall made of cellulose and a large central vacuole that stores water.
+A typical human cell is about 100 micrometres wide, while most bacteria are only 1 to 5 micrometres long, so a human cell is far larger than a bacterium.
+
+=== Photosynthesis
+Photosynthesis is the process by which green plants make glucose from carbon dioxide and water using light energy. It takes place in the chloroplasts, which contain the green pigment chlorophyll. Oxygen is released as a by-product through tiny pores in the leaf called stomata.
+The word equation is carbon dioxide plus water gives glucose plus oxygen. Six molecules of carbon dioxide and six molecules of water produce one molecule of glucose and six molecules of oxygen.
+The rate of photosynthesis depends on three limiting factors: light intensity, carbon dioxide concentration and temperature. Most plant enzymes stop working well above 45 degrees Celsius, so the rate falls sharply at high temperatures.
+
+=== Genetics and Inheritance
+A gene is a section of DNA that codes for a protein. Humans have 23 pairs of chromosomes, which makes 46 chromosomes in each body cell. An allele is a different version of the same gene. A dominant allele shows its effect even if only one copy is present, while a recessive allele shows its effect only when two copies are present.
+Gregor Mendel studied pea plants in the 1860s and worked out the basic laws of inheritance. When two plants that each carry one dominant and one recessive allele are crossed, about 3 in 4 offspring show the dominant trait and 1 in 4 show the recessive trait.
+Mutation is a random change in DNA. Most mutations have no effect, but a few can cause disease or produce useful new traits.
+
+=== Newton's Laws of Motion
+Newton's first law says an object stays at rest or keeps moving at a constant speed unless an unbalanced force acts on it. This resistance to changes in motion is called inertia.
+Newton's second law says force equals mass times acceleration, written F = ma. The unit of force is the newton, and one newton accelerates a mass of 1 kilogram at 1 metre per second squared.
+Newton's third law says that every action has an equal and opposite reaction. When a rocket pushes gas downward, the gas pushes the rocket upward.
+Weight is the force of gravity on an object. On Earth the acceleration due to gravity is about 9.8 metres per second squared, so a 10 kilogram mass weighs about 98 newtons.
+
+=== Electricity and Circuits
+Electric current is the rate of flow of charge, measured in amperes. Voltage is the energy given to each unit of charge, measured in volts. Resistance is the opposition to current, measured in ohms.
+Ohm's law says voltage equals current times resistance, written V = IR. If a 12 volt battery is connected across a 4 ohm resistor, the current is 3 amperes.
+In a series circuit the components sit one after another, so the same current passes through each and the total resistance is the sum of the resistances. In a parallel circuit each component has its own branch, so if one bulb breaks the others stay lit. Homes are wired in parallel for this reason.
+Electrical power equals voltage times current, measured in watts.
+
+=== Heat and Thermodynamics
+Temperature is a measure of the average kinetic energy of particles. Heat is energy that moves from a hotter object to a colder one. Heat travels by conduction in solids, by convection in fluids and by radiation through empty space.
+The first law of thermodynamics says energy cannot be created or destroyed, only changed from one form to another. The second law says heat flows naturally from hot to cold, and that entropy, a measure of disorder, tends to increase.
+Water boils at 100 degrees Celsius and freezes at 0 degrees Celsius at normal pressure. Absolute zero, the lowest possible temperature, is minus 273 degrees Celsius, which is 0 kelvin. The specific heat of water is about 4200 joules per kilogram per degree, which is why oceans warm slowly.
+
+=== The Periodic Table
+The periodic table arranges elements in order of atomic number, which is the number of protons in the nucleus. Dmitri Mendeleev published the first widely accepted table in 1869 and left gaps for elements not yet discovered.
+Columns are called groups and rows are called periods. Elements in the same group have the same number of outer electrons, so they react in similar ways. Group 1 elements are the alkali metals, which react strongly with water. Group 17 elements are the halogens. Group 18 elements are the noble gases, which rarely react because their outer shells are full.
+There are 118 known elements. Metals sit on the left of the table and non-metals on the right.
+
+=== Acids and Bases
+An acid is a substance that releases hydrogen ions in water. A base is a substance that accepts hydrogen ions. The pH scale runs from 0 to 14. A pH below 7 is acidic, a pH of 7 is neutral and a pH above 7 is basic.
+Pure water has a pH of 7. Stomach acid has a pH of about 2, and household bleach has a pH of about 13.
+Neutralisation is the reaction between an acid and a base, which produces a salt and water. For example, hydrochloric acid and sodium hydroxide produce sodium chloride and water. Indicators such as litmus change colour to show whether a solution is acidic or basic: litmus turns red in acid and blue in a base.
+
+=== The French Revolution
+The French Revolution began in 1789, when France faced a financial crisis, poor harvests and anger at the privileges of the nobility. The Estates-General met in May 1789 for the first time since 1614.
+On 14 July 1789 a crowd stormed the Bastille, a royal fortress and prison in Paris. In August the National Assembly issued the Declaration of the Rights of Man and of the Citizen. King Louis XVI was executed by guillotine in January 1793.
+The Reign of Terror followed from 1793 to 1794 under Maximilien Robespierre, during which about 17,000 people were officially executed. Robespierre himself was executed in July 1794. Napoleon Bonaparte seized power in a coup in 1799, which ended the revolutionary period.
+
+=== The Water Cycle
+The water cycle is the continuous movement of water between the oceans, the air and the land. Evaporation is the change of liquid water into vapour, driven by heat from the Sun. Transpiration is the loss of water vapour from the leaves of plants.
+Condensation is the cooling of water vapour into tiny droplets, which form clouds. Precipitation is water falling from clouds as rain, snow, sleet or hail. Some of it runs off the land into rivers, and some soaks into the ground to become groundwater.
+About 97 percent of the water on Earth is salt water in the oceans. Only about 3 percent is fresh water, and most of that is locked in ice caps and glaciers.
+
+=== Ecosystems and Food Chains
+An ecosystem is a community of living things together with their non-living environment. A food chain shows how energy passes from one organism to the next. Producers, such as plants, make their own food. Consumers eat other organisms. Decomposers, such as fungi and bacteria, break down dead material and return nutrients to the soil.
+Only about 10 percent of the energy at one level passes to the next level, since the rest is lost as heat. This is why food chains rarely have more than 5 levels.
+A keystone species is a species that has a very large effect on its ecosystem compared with its numbers. Removing wolves from Yellowstone National Park changed the behaviour of deer and damaged the riverside plants.
+
+=== The Digestive System
+Digestion is the breakdown of food into small molecules that the body can absorb. It begins in the mouth, where teeth chew the food and the enzyme amylase in saliva starts to break down starch.
+Food passes down the oesophagus to the stomach, where hydrochloric acid kills bacteria and the enzyme pepsin breaks down protein. The liver makes bile, which is stored in the gall bladder and breaks fat into small droplets.
+Most absorption happens in the small intestine, which is about 6 metres long and lined with tiny finger-like villi that increase its surface area. The large intestine absorbs water, and undigested waste leaves the body through the rectum.

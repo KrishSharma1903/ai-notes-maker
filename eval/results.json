@@ -1,0 +1,139 @@
+{
+  "guard": {
+    "split": "test",
+    "nli_model": "cross-encoder/nli-deberta-v3-small",
+    "old guard": {
+      "nli_threshold": null,
+      "true_claims_kept": {
+        "count": 20,
+        "total": 20,
+        "share": 1.0
+      },
+      "number_caught": {
+        "count": 8,
+        "total": 8,
+        "share": 1.0
+      },
+      "swap_caught": {
+        "count": 1,
+        "total": 10,
+        "share": 0.1
+      },
+      "invented_caught": {
+        "count": 3,
+        "total": 3,
+        "share": 1.0
+      },
+      "flipped_caught": {
+        "count": 0,
+        "total": 9,
+        "share": 0.0
+      },
+      "made_up_caught": {
+        "count": 12,
+        "total": 30,
+        "share": 0.4
+      },
+      "formula_true_kept": {
+        "count": 3,
+        "total": 3,
+        "share": 1.0
+      },
+      "formula_made_up_caught": {
+        "count": 1,
+        "total": 3,
+        "share": 0.3333333333333333
+      }
+    },
+    "old guard + NLI": {
+      "nli_threshold": 0.5,
+      "true_claims_kept": {
+        "count": 20,
+        "total": 20,
+        "share": 1.0
+      },
+      "number_caught": {
+        "count": 8,
+        "total": 8,
+        "share": 1.0
+      },
+      "swap_caught": {
+        "count": 8,
+        "total": 10,
+        "share": 0.8
+      },
+      "invented_caught": {
+        "count": 3,
+        "total": 3,
+        "share": 1.0
+      },
+      "flipped_caught": {
+        "count": 7,
+        "total": 9,
+        "share": 0.7777777777777778
+      },
+      "made_up_caught": {
+        "count": 26,
+        "total": 30,
+        "share": 0.8666666666666667
+      },
+      "formula_true_kept": {
+        "count": 3,
+        "total": 3,
+        "share": 1.0
+      },
+      "formula_made_up_caught": {
+        "count": 3,
+        "total": 3,
+        "share": 1.0
+      }
+    },
+    "old guard + NLI at 0.85 (secondary)": {
+      "nli_threshold": 0.85,
+      "true_claims_kept": {
+        "count": 19,
+        "total": 20,
+        "share": 0.95
+      },
+      "number_caught": {
+        "count": 8,
+        "total": 8,
+        "share": 1.0
+      },
+      "swap_caught": {
+        "count": 8,
+        "total": 10,
+        "share": 0.8
+      },
+      "invented_caught": {
+        "count": 3,
+        "total": 3,
+        "share": 1.0
+      },
+      "flipped_caught": {
+        "count": 9,
+        "total": 9,
+        "share": 1.0
+      },
+      "made_up_caught": {
+        "count": 28,
+        "total": 30,
+        "share": 0.9333333333333333
+      },
+      "formula_true_kept": {
+        "count": 2,
+        "total": 3,
+        "share": 0.6666666666666666
+      },
+      "formula_made_up_caught": {
+        "count": 3,
+        "total": 3,
+        "share": 1.0
+      }
+    },
+    "nli_load_seconds": 12.9,
+    "claims_checked_by_nli": 38,
+    "nli_ms_per_checked_claim": 303,
+    "nli_ms_per_claim_overall": 230
+  }
+}
