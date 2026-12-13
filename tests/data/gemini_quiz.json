@@ -1,0 +1,166 @@
+{
+  "questions": [
+    {
+      "question": "Which type of cell keeps its DNA enclosed inside a nucleus?",
+      "options": [
+        "Prokaryotic cell",
+        "Eukaryotic cell",
+        "Bacterial cell",
+        "Vacuole cell"
+      ],
+      "answer_index": 1,
+      "answer_statement": "Eukaryotic cells, found in plants and animals, keep their DNA inside a nucleus.",
+      "explanation": "According to passage [1], eukaryotic cells keep their DNA inside a nucleus, whereas prokaryotic cells have no nucleus and their DNA floats freely.",
+      "topic": "Cell Biology",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "question": "When two pea plants that each carry one dominant and one recessive allele are crossed, what proportion of the offspring shows the dominant trait?",
+      "options": [
+        "About 1 in 4 offspring",
+        "About 2 in 4 offspring",
+        "About 3 in 4 offspring",
+        "About 4 in 4 offspring"
+      ],
+      "answer_index": 2,
+      "answer_statement": "When two plants that each carry one dominant and one recessive allele are crossed, about 3 in 4 offspring show the dominant trait and 1 in 4 show the recessive trait.",
+      "explanation": "Gregor Mendel worked out that crossing two plants carrying one dominant and one recessive allele results in about 3 in 4 offspring showing the dominant trait.",
+      "topic": "Genetics",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "question": "If a rocket pushes gas downward to launch, which law explains why the gas pushes the rocket upward?",
+      "options": [
+        "Newton's first law",
+        "Newton's second law",
+        "Newton's third law",
+        "The law of universal gravitation"
+      ],
+      "answer_index": 2,
+      "answer_statement": "Newton's third law says that every action has an equal and opposite reaction.",
+      "explanation": "Passage [5] explains Newton's third law as stating every action has an equal and opposite reaction, using the example of a rocket pushing gas downward and the gas pushing the rocket upward.",
+      "topic": "Physics - Mechanics",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "question": "How much current flows through a circuit if a 12 volt battery is connected across a 4 ohm resistor?",
+      "options": [
+        "3 amperes",
+        "8 amperes",
+        "16 amperes",
+        "48 amperes"
+      ],
+      "answer_index": 0,
+      "answer_statement": "If a 12 volt battery is connected across a 4 ohm resistor, the current is 3 amperes.",
+      "explanation": "Using Ohm's law (V = IR), dividing 12 volts by 4 ohms yields a current of 3 amperes.",
+      "topic": "Physics - Electricity",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "question": "Why are homes wired in parallel rather than in series?",
+      "options": [
+        "Because parallel circuits increase total resistance",
+        "Because if one bulb breaks the others stay lit",
+        "Because parallel circuits consume zero electrical power",
+        "Because parallel circuits stop current from flowing"
+      ],
+      "answer_index": 1,
+      "answer_statement": "In a parallel circuit each component has its own branch, so if one bulb breaks the others stay lit.",
+      "explanation": "Passages [7] and [8] state that homes are wired in parallel because each component has its own branch, ensuring that if one bulb breaks, the others remain lit.",
+      "topic": "Physics - Electricity",
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "question": "By what mechanism does heat travel through empty space?",
+      "options": [
+        "Conduction",
+        "Convection",
+        "Radiation",
+        "Neutralisation"
+      ],
+      "answer_index": 2,
+      "answer_statement": "Heat travels by conduction in solids, by convection in fluids and by radiation through empty space.",
+      "explanation": "Passage [9] specifies that heat travels by conduction in solids, convection in fluids, and radiation through empty space.",
+      "topic": "Thermodynamics",
+      "sources": [
+        9
+      ]
+    },
+    {
+      "question": "What is produced when hydrochloric acid reacts with sodium hydroxide in a neutralisation reaction?",
+      "options": [
+        "Hydrogen gas and oxygen gas",
+        "Sodium chloride and water",
+        "Bile and pepsin",
+        "Cellulose and starch"
+      ],
+      "answer_index": 1,
+      "answer_statement": "For example, hydrochloric acid and sodium hydroxide produce sodium chloride and water.",
+      "explanation": "Passages [11] and [12] state that neutralisation between an acid and a base produces a salt and water, specifically producing sodium chloride and water from hydrochloric acid and sodium hydroxide.",
+      "topic": "Chemistry",
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "question": "What colour does litmus indicator turn when placed in an acidic solution?",
+      "options": [
+        "Blue",
+        "Red",
+        "Yellow",
+        "Green"
+      ],
+      "answer_index": 1,
+      "answer_statement": "Indicators such as litmus change colour to show whether a solution is acidic or basic: litmus turns red in acid and blue in a base.",
+      "explanation": "Passage [12] states that litmus turns red in acid and blue in a base.",
+      "topic": "Chemistry",
+      "sources": [
+        12
+      ]
+    },
+    {
+      "question": "Why do food chains rarely have more than 5 levels?",
+      "options": [
+        "Because producers stop making energy after 5 levels",
+        "Because decomposers destroy all remaining energy",
+        "Because only about 10 percent of energy passes to the next level",
+        "Because keystone species eliminate top consumers"
+      ],
+      "answer_index": 2,
+      "answer_statement": "Only about 10 percent of the energy at one level passes to the next level, since the rest is lost as heat.",
+      "explanation": "Passage [13] explains that because only about 10 percent of energy passes to the next level (with the rest lost as heat), food chains rarely exceed 5 levels.",
+      "topic": "Ecology",
+      "sources": [
+        13
+      ]
+    },
+    {
+      "question": "Where does the breakdown of protein begin in the human digestive system?",
+      "options": [
+        "In the mouth by amylase",
+        "In the stomach by pepsin",
+        "In the liver by bile",
+        "In the large intestine by bacteria"
+      ],
+      "answer_index": 1,
+      "answer_statement": "Food passes down the oesophagus to the stomach, where hydrochloric acid kills bacteria and the enzyme pepsin breaks down protein.",
+      "explanation": "Passage [15] indicates that protein breakdown takes place in the stomach using the enzyme pepsin.",
+      "topic": "Human Biology",
+      "sources": [
+        15
+      ]
+    }
+  ]
+}
