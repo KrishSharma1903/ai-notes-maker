@@ -1,3 +1,5 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
 streamlit>=1.66
 google-genai>=2.32
 pydantic>=2.14
