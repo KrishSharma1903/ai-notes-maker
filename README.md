@@ -2,6 +2,8 @@
 
 **Drop in a PDF and get short notes and a quiz, each checked against your pages.**
 
+**Try it live:** https://ai-notes-maker.streamlit.app
+
 Works with lecture slides, textbook chapters, class notes and even scanned pages. Pick a page range to
 study one chapter at a time.
 
